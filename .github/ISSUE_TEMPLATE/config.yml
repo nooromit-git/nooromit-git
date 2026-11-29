@@ -1,0 +1,8 @@
+blank_issues_enabled: false
+contact_links:
+  - name: پیگیری خصوصی سفارش
+    url: https://t.me/NooromitProjectsBot?start=ticket
+    about: پیام و فایل پروژه را در پرونده خود بفرستید.
+  - name: همکاری با تیم
+    url: https://t.me/NooromitProjectsBot?start=collab
+    about: تخصص و نمونه‌کار خود را معرفی کنید.
