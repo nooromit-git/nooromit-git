@@ -1,0 +1,24 @@
+name: پیشنهاد بهبود
+description: برای ربات، پنل یا وب‌سایت نورومیت پیشنهاد بدهید.
+title: "[پیشنهاد] "
+body:
+  - type: dropdown
+    id: area
+    attributes:
+      label: بخش مرتبط
+      options: [ربات تلگرام, پنل پروژه, وب‌سایت, مستندات]
+    validations:
+      required: true
+  - type: textarea
+    id: need
+    attributes:
+      label: چه کاری برای شما دشوار است؟
+      description: یک مثال بدون اطلاعات شخصی یا کد سفارش بنویسید.
+    validations:
+      required: true
+  - type: textarea
+    id: result
+    attributes:
+      label: انتظار دارید چه چیزی تغییر کند؟
+    validations:
+      required: true
