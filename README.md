@@ -1,28 +1,41 @@
 <div align="center">
-<img src="https://nooromit-studio.mahanseifi87.workers.dev/brand.jpg" width="100" height="100" alt="نشان نورومیت" />
+<img src="https://nooromit-studio.mahanseifi87.workers.dev/brand.jpg" width="100" height="100" alt="نشان نورومیت">
 
 # نورومیت | NOOROMIT
 
-**طراحی وب، توسعهٔ ربات تلگرام و اتوماسیون برای کسب‌وکارها**
+**استودیو طراحی وب، ربات تلگرام و اتوماسیون**
 
-[ثبت پروژه](https://t.me/NooromitProjectsBot?start=order) · [مشاوره با تیم](https://t.me/NooromitProjectsBot?start=consult) · [وب‌سایت نورومیت](https://nooromit.ir/)
-
+[وب‌سایت](https://nooromit.ir/) · [ثبت پروژه](https://t.me/NooromitProjectsBot?start=order) · [مشاوره](https://t.me/NooromitProjectsBot?start=consult) · [همکاری](https://t.me/NooromitProjectsBot?start=collab)
 </div>
 
-## میز پروژه نورومیت
+## محصولات نورومیت
 
-اگر برای فروشگاه، تیم یا کسب‌وکارتان نرم‌افزار می‌خواهید، با یک مثال شروع کنید. مثلاً «می‌خواهم مشتری در تلگرام سفارش ثبت کند و همکارم وضعیت سفارش را ببیند». در ربات شرح را بفرستید و تصویر یا لینک نمونه را به پرونده اضافه کنید. تیم پس از بررسی، دامنهٔ کار، هزینه و زمان را پیشنهاد می‌کند. پیام‌ها و تحویل را از همان پرونده پیگیری کنید.
+| محصول | چه کاری انجام می‌دهد؟ | دسترسی |
+| --- | --- | --- |
+| ربات سفارش | شرح پروژه، مشاوره، پیوست و تیکت | [تلگرام](https://t.me/NooromitProjectsBot) |
+| پنل پروژه | پیشنهاد، گفتگو، فایل و وضعیت تحویل | [باز کردن پنل](https://nooromit-studio.mahanseifi87.workers.dev/app) |
+| وب‌سایت نورومیت | معرفی خدمات و مسیر شروع پروژه | [نورومیت](https://nooromit.ir/) |
+| اخبار نورومیت | خبر و مقالهٔ فناوری | [اخبار](https://nooromit.ir/news/) |
+| گالری نورومیت | مجموعهٔ تصاویر و ویدئوهای هوش مصنوعی | [گالری](https://nooromit.ir/nooro.img/) |
+| ابزار بررسی هش | بررسی هش محتوا | [باز کردن ابزار](https://nooromit.ir/sos) |
 
-| هدفتان چیست؟ | از کجا شروع کنید؟ |
+## نمونه‌کدهای قابل اجرا
+
+| نمونه | ورودی و خروجی |
 | --- | --- |
-| دربارهٔ هزینه یا روش اجرا سؤال دارم | [مشاورهٔ خصوصی](https://t.me/NooromitProjectsBot?start=consult) |
-| پروژهٔ جاری دارم | [پنل پروژه](https://nooromit-studio.mahanseifi87.workers.dev/app) |
-| در سفارش به مشکل خورده‌ام | [تیکت پشتیبانی](https://t.me/NooromitProjectsBot?start=ticket) |
-| برای همکاری تخصص دارم | [ارسال تخصص و نمونه‌کار](https://t.me/NooromitProjectsBot?start=collab) |
-| برای محصول ایده دارم | [ثبت پیشنهاد عمومی](https://github.com/nooromit-git/nooromit-git/issues/new?template=idea.yml) |
+| [سازندهٔ شرح پروژه](examples/project-brief.js) | هدف و خروجی را به یک شرح فارسی یا انگلیسی تبدیل می‌کند. |
+| [مراحل انجام پروژه](examples/project-milestones.js) | وضعیت پرونده را به مرحلهٔ انجام‌شده، فعلی یا بعدی نگاشت می‌کند. |
+| [خلاصهٔ صف پشتیبانی](examples/support-queue.js) | تعداد تیکت‌های باز، منتظر تیم، منتظر مشتری و بسته را گزارش می‌دهد. |
+| [مسیریابی تلگرام](examples/request-route.js) | لینک سفارش، مشاوره، تیکت یا همکاری را می‌سازد. |
 
-## مشارکت در گیت‌هاب
+برای اجرای تست‌ها پس از کلون کردن مخزن، دستور `npm test` را در Node.js اجرا کنید.
 
-برای پیشنهاد، مسئله‌ای را که دیده‌اید و نتیجه‌ای را که انتظار دارید بنویسید. برای بهتر کردن راهنما، یک Pull Request کوچک با توضیح تغییر بفرستید. برای همکاری پروژه‌ای، لینک نمونه‌کار و نقش خودتان در آن را خصوصی بفرستید. [راهنمای مشارکت](https://github.com/nooromit-git/nooromit-git/blob/main/CONTRIBUTING.md)
+## همکاری و پیشنهاد
 
-**NOOROMIT Projects** is a Persian-language workspace for software commissioning, Telegram bot development, consultation and customer support. [Telegram channel](https://t.me/nooromit)
+- برای همکاری فنی، تخصص و نمونه‌کار را از طریق ربات بفرستید. [فرم همکاری](https://t.me/NooromitProjectsBot?start=collab)
+- برای پیشنهاد تغییر در سایت، پنل یا ربات، مسئله و نمونهٔ واقعی را شرح دهید. [فرم پیشنهاد عمومی](https://github.com/nooromit-git/nooromit-git/issues/new?template=idea.yml)
+- برای اصلاح کد نمونه یا مستندات، یک Pull Request کوچک بفرستید. [راهنمای مشارکت](CONTRIBUTING.md)
+- برای دیدن مقایسهٔ صفحات کارفرما و پشتیبانی، گزارش طراحی را باز کنید. [بررسی پلتفرم‌ها](docs/product-research.fa.md)
+
+**NOOROMIT** builds web software and Telegram workflows. The examples above cover project intake, milestones and customer support.
+
