@@ -39,3 +39,6 @@
 
 **NOOROMIT** builds web software and Telegram workflows. The examples above cover project intake, milestones and customer support.
 
+## راهنمای استودیو
+
+برای آماده‌کردن شرح سفارش، بازبینی تحویل روی گوشی و دسکتاپ یا مشارکت در ابزارهای نورومیت، راهنمای استودیو را بخوانید. [راهنمای کارفرما و توسعه‌دهنده](docs/studio-handbook.fa.md) · [نمونه‌کارهای سایت](https://nooromit.ir/?view=work) · [نمونه‌کدها](https://nooromit.ir/?view=code)
