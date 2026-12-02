@@ -1,9 +1,9 @@
 <div align="center">
-<img src="https://nooromit-studio.mahanseifi87.workers.dev/brand.jpg" width="100" height="100" alt="نشان نورومیت">
+<img src="https://nooromit.ir/img-logo.jpg" width="100" height="100" alt="نشان نورومیت">
 
 # نورومیت | NOOROMIT
 
-**استودیو طراحی وب، ربات تلگرام و اتوماسیون**
+**اخبار فناوری، ابزارهای وب، گالری هوش مصنوعی و استودیو توسعهٔ نرم‌افزار**
 
 [وب‌سایت](https://nooromit.ir/) · [ثبت پروژه](https://t.me/NooromitProjectsBot?start=order) · [مشاوره](https://t.me/NooromitProjectsBot?start=consult) · [همکاری](https://t.me/NooromitProjectsBot?start=collab)
 </div>
@@ -18,6 +18,10 @@
 | اخبار نورومیت | خبر و مقالهٔ فناوری | [اخبار](https://nooromit.ir/news/) |
 | گالری نورومیت | مجموعهٔ تصاویر و ویدئوهای هوش مصنوعی | [گالری](https://nooromit.ir/nooro.img/) |
 | ابزار بررسی هش | بررسی هش محتوا | [باز کردن ابزار](https://nooromit.ir/sos) |
+
+## توسعه‌دهندگان
+
+[صفحهٔ کد نورومیت](https://nooromit.ir/?view=code) · [کتابخانهٔ ابزارها و مستندات](docs/developer-library.fa.md) · [راهنمای مشارکت](CONTRIBUTING.md)
 
 ## نمونه‌کدهای قابل اجرا
 
